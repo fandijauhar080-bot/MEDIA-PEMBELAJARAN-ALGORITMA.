@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Logaritma</title>
+    <!-- Tambahkan MathJax untuk rendering rumus matematika -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 20px;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        nav {
+            margin: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        section {
+            background-color: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        .rumus {
+            background-color: #e8f5e8;
+            padding: 10px;
+            border-left: 5px solid #4CAF50;
+            margin: 10px 0;
+        }
+        .soal {
+            background-color: #fff3cd;
+            padding: 10px;
+            border-left: 5px solid #ffc107;
+            margin: 10px 0;
+        }
+        .pembahasan {
+            background-color: #d1ecf1;
+            padding: 10px;
+            border-left: 5px solid #17a2b8;
+            margin: 10px 0;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+        
+        .TUJUAN {
+            text-align: center;
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 10px
+        }
+
+        .DEFINISI {
+            text-align: left;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border-radius: 10px
+        }
+
+        .KUIS {
+            text-align: center;
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            border-radius: 10px
+        }
+    </style>
+</head>
+    <header>
+        <h1>LOGARITMA</h1>
+        <p>MEDIA PEMBELAJARAN By Jerome Polin</p>
+    </header>
+
+    <section id="PENDAHULUAN">
+        <div class="TUJUAN">
+            <P>PENDAHULUAN</P>
+            <p>Logaritma adalah operasi kebalikan dari eksponensial atau perpangkatan, yang mencari pangkat suatu bilangan pokok untuk menghasilkan bilangan tertentu. Sebagai contoh, jika \(a^{b}=c\), maka bentuk logaritmanya adalah \(a\log c=b\), di mana \(a\) adalah basis, \(c\) adalah numerus, dan \(b\) adalah hasil logaritma. Logaritma sangat berguna untuk menyederhanakan perhitungan bilangan besar dan digunakan dalam berbagai aplikasi seperti perhitungan keuangan dan seismologi. </p>
+        </div>
+    </section>
+    
+    <section id="TUJUAN PEMBELAJARAN">
+        <div class="TUJUAN">
+            <P>TUJUAN PEMBELAJARAN</P>
+            <p> Membekali siswa dengan kemampuan memahami konsep, Menerapkan sifat-sifatnya, dan Pengembangan Keterampilan Berpikir Logis.</p>
+        </div>
+    </section>
+
+    <section id="DEFINISI DARI MATERI">
+        <div class="DEFINISI">
+            <P>DEFINISI MATERI LOGARITMA</P>
+            <p> Logaritma adalah operasi kebalikan dari eksponen (perpangkatan) yang digunakan untuk mencari besar pangkat dari suatu bilangan. Misalnya, jika \(10^{2}=100\), maka logaritma dari 100 dengan basis 10 adalah 2, yang ditulis sebagai \({}^{10}\log (100)=2\).</p>
+            <p> Logaritma menjawab pertanyaan "pangkat berapa" yang diperlukan untuk menghasilkan suatu bilangan dari bilangan pokok tertentu. Hubungan dengan eksponen: Jika bentuk eksponennya adalah \(a^{c}=b\), maka bentuk logaritmanya adalah \({}^{a}\log (b)=c\).  </p>
+            <p> Fungsi: Logaritma sangat berguna untuk menyederhanakan perhitungan yang melibatkan bilangan berpangkat besar dan sering digunakan dalam berbagai bidang seperti fisika (akustik, peluruhan zat) dan kimia (orde reaksi).  </p>
+            <p> Notasi khusus: Logaritma umum: Basis 10 biasanya tidak ditulis, sehingga \({}^{10}\log (y)\) cukup ditulis sebagai \(\log (y)\).  </p>
+            <p> Logaritma natural: Basis \(e\) (sekitar 2,718) ditulis sebagai \(\ln (y)\)</p>
+        </div>
+    </section>
+</body>
+
+    <nav>
+        <a href="#rumus1">Rumus 1</a>
+        <a href="#rumus2">Rumus 2</a>
+        <a href="#rumus3">Rumus 3</a>
+        <a href="#rumus4">Rumus 4</a>
+        <a href="#rumus5">Rumus 5</a>
+        <a href="#kuis">KUIS</a>
+
+    </nav>
+    
+    <section id="rumus1">
+        <h2>Rumus 1: Definisi Logaritma</h2>
+        <div class="rumus">
+            <p>Pengenalan apa itu Logaritma, sebagai nilai eksponen yang menunjukkan berapa kali basis harus dipangkatkan untuk mendapatkan angka tertentu. contoh, Jika \( b^c = a \), maka \( \log_b a = c \).</p>
+        <!-- LOGARITMA VIDEO/1125.mp4 -->
+        <div style="text-align: center; margin: 30px 0;">
+            <video controls style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <source src="LOGARITMA VIDEO/1125.mp4" type="video/mp4">
+        <p style="margin-top: 10px; font-size: 1em; color: #666;">logaritma-video</p>
+        </div>
+        <h3>Soal Mudah</h3>
+        <div class="soal">
+            <p>Hitung \( \log_2 8 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( 2^3 = 8 \), jadi \( \log_2 8 = 3 \).</p>
+        </div>
+        <h3>Soal Susah</h3>
+        <div class="soal">
+            <p>Hitung \( \log_{10} 0.01 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( 10^{-2} = 0.01 \), jadi \( \log_{10} 0.01 = -2 \).</p>
+        </div>
+    </section>
+    
+    <section id="rumus2">
+        <h2>Rumus 2: Logaritma dari 1</h2>
+        <div class="rumus">
+            <p>\( 1 \log_b  = 0 \) untuk basis \( b > 0 \) dan \( b \neq 1 \).</p>
+        <!-- LOGARITMA VIDEO/1125(1).mp4 -->
+        <div style="text-align: center; margin: 30px 0;">
+            <video controls style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <source src="LOGARITMA VIDEO/1125(1).mp4" type="video/mp4">
+        <p style="margin-top: 10px; font-size: 1em; color: #666;">logaritma-video</p>
+        </div>
+        <h3>Soal Mudah</h3>
+        <div class="soal">
+            <p>Hitung 1 \( \log_5 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: 1 \( \log_5 = 0 \).</p>
+        </div>
+        <h3>Soal Susah</h3>
+        <div class="soal">
+            <p>Jika 1 \( \log_b = 0 \), tentukan nilai \( b \) yang memenuhi \( b^2 = 4 \) dan \( b > 0 \), \( b \neq 1 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( b^2 = 4 \) menghasilkan \( b = 2 \) atau \( b = -2 \), tetapi logaritma memerlukan basis positif dan tidak sama dengan 1, jadi \( b = 2 \).</p>
+        </div>
+    </section>
+    
+    <section id="rumus3">
+        <h2>Rumus 4: Logaritma Perkalian dan pembagian</h2>
+        <div class="rumus">
+            <p>\( \log_b (m / n) = \log_b m - \log_b n \).</p>
+            <p>\( \log_b (m \cdot n) = \log_b m + \log_b n \).</p>
+        <!-- LOGARITMA VIDEO/1125(2).mp4 -->
+        <div style="text-align: center; margin: 30px 0;">
+            <video controls style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <source src="LOGARITMA VIDEO/1125(2).mp4" type="video/mp4">
+        <p style="margin-top: 10px; font-size: 1em; color: #666;">Video pengenalan logaritma (lokal)</p>
+        </div>
+        <h3>Soal Mudah Perkalian</h3>
+        <div class="soal">
+            <p>Hitung \( \log_2 4 + \log_2 8 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_2 4 = 2 \), \( \log_2 8 = 3 \), jadi \( 2 + 3 = 5 \), atau \( \log_2 (4 \cdot 8) = \log_2 32 = 5 \).</p>
+        </div>
+        <h3>Soal Susah Perkalian</h3>
+        <div class="soal">
+            <p>Hitung \( \log_{10} 1000 + \log_{10} 0.1 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_{10} 1000 = 3 \), \( \log_{10} 0.1 = -1 \), jadi \( 3 + (-1) = 2 \), atau \( \log_{10} (1000 \cdot 0.1) = \log_{10} 100 = 2 \).</p>
+        </div>
+        <h3>Soal Mudah Pembagian</h3>
+        <div class="soal">
+            <p>Hitung \( \log_3 27 - \log_3 9 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_3 27 = 3 \), \( \log_3 9 = 2 \), jadi \( 3 - 2 = 1 \), atau \( \log_3 (27 / 9) = \log_3 3 = 1 \).</p>
+        </div>
+        <h3>Soal Susah Pembagian</h3>
+        <div class="soal">
+            <p>Hitung \( \log_5 625 - \log_5 25 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_5 625 = 4 \), \( \log_5 25 = 2 \), jadi \( 4 - 2 = 2 \), atau \( \log_5 (625 / 25) = \log_5 25 = 2 \).</p>
+        </div>
+    </section>
+    
+    <section id="rumus4">
+        <h2>Rumus 3: Logaritma</h2>
+        <div class="rumus">
+            <p>\( a \log_b = c \log_a / c \log_b \).</p>
+        <!-- LOGARITMA VIDEO/1125(4).mp4 -->
+        <div style="text-align: center; margin: 30px 0;">
+            <video controls style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <source src="LOGARITMA VIDEO/1125(4).mp4" type="video/mp4">
+        <p style="margin-top: 10px; font-size: 1em; color: #666;">Video pengenalan logaritma (lokal)</p>
+        </div>
+        <h3>Soal Mudah</h3>
+        <div class="soal">
+            <p>Hitung \( 8 \log 32 = \)</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( 2 \log 32 / 2 \log 8 \ \). maka kita dapatkan hasilnya 5/3</p>
+        </div>
+        <h3>Soal Susah</h3>
+        <div class="soal">
+            <p>Hitung \( 64 \log 1024 = \)</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( 2 \log 1024 / 2 \log 64 \ \), maka kita dapatkan hasilnya 10/6, dapat disederhanakan lagi menjadi 5/3. </p>
+        </div>
+    </section>
+    
+    <section id="rumus5">
+        <h2>Rumus 6: Logaritma Pangkat</h2>
+        <div class="rumus">
+            <p>\( b \log (m^k) = k \cdot b \log m \).</p>
+        <!-- LOGARITMA VIDEO/1125(3).mp4 -->
+        <div style="text-align: center; margin: 30px 0;">
+            <video controls style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                <source src="LOGARITMA VIDEO/1125(3).mp4" type="video/mp4">
+        <p style="margin-top: 10px; font-size: 1em; color: #666;">Video pengenalan logaritma (lokal)</p>
+        </div>
+        <h3>Soal Mudah</h3>
+        <div class="soal">
+            <p>Hitung \( 2 \log_4 16 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_4 16 = 2 \), jadi \( 2 \times 2 = 4 \), atau \( \log_4 (16^2) = \log_4 256 = 4 \).</p>
+        </div>
+        <h3>Soal Susah</h3>
+        <div class="soal">
+            <p>Hitung \( \frac{1}{2} \log_{10} 10000 \).</p>
+        </div>
+        <div class="pembahasan">
+            <p>Jawab: \( \log_{10} 10000 = 4 \), jadi \( \frac{1}{2} \times 4 = 2 \), atau \( \log_{10} (\sqrt{10000}) = \log_{10} 100 = 2 \).</p>
+        </div>
+    </section>
+
+    <section id="KUIS">
+        <h2> KUIS UNTUK MELATIH KEPAHAMAN SISWA</h2>
+        <div class="KUIS">
+            <!-- LOGARITMA FOTO/Screenshot 2025-11-26 104729.png -->
+            <div style="text-align: center; margin: 30px 0;">
+                <img src="LOGARITMA FOTO/Screenshot 2025-11-26 104729.png" 
+            alt="Pengenalan Logaritma" 
+            style="max-width: 100%; height: auto; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Media Pembelajaran Logaritma. Dibuat untuk tujuan edukasi.</p>
+    </footer>
+</body>
+</html>
